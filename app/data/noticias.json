@@ -1,0 +1,45 @@
+{
+    "ultima_atualizacao": "2026-05-03 22:22:41",
+    "noticias": [
+        {
+            "titulo": "Sistemas de Recomendação: Como Netflix, Spotify e Amazon Acertam o Que Você Quer",
+            "link": "https://cetax.com.br/sistemas-de-recomendacao/",
+            "descricao": "Sistemas de Recomendação: Como Funcionam e Por Que São Essenciais Introdução Os sistemas de recomendação influenciam o que assistimos, ouvimos, compramos e até o que",
+            "data": "maio 3, 2026",
+            "categoria": "Engenharia de Dados",
+            "fonte": "Cetax"
+        },
+        {
+            "titulo": "IA Generativa: Como Funciona e Por Que Está Transformando Todas as Indústrias",
+            "link": "https://cetax.com.br/ia-generativa/",
+            "descricao": "IA Generativa: Como Funciona e Por Que Está Transformando o Mundo Introdução A IA generativa revolucionou a forma como criamos conteúdo, escrevemos textos, geramos imagens,",
+            "data": "maio 3, 2026",
+            "categoria": "Engenharia de Dados",
+            "fonte": "Cetax"
+        },
+        {
+            "titulo": "Processamento de Linguagem Natural (PLN): Conceitos, História e Aplicações Práticas",
+            "link": "https://cetax.com.br/processamento-de-linguagem-natural/",
+            "descricao": "Processamento de Linguagem Natural: História, Conceitos e Aplicações Introdução O Processamento de Linguagem Natural (PLN) — ou NLP (Natural Language Processing) — é uma área",
+            "data": "maio 3, 2026",
+            "categoria": "Engenharia de Dados",
+            "fonte": "Cetax"
+        },
+        {
+            "titulo": "Modelos Preditivos: O que São, Como Funcionam e Onde São Usados",
+            "link": "https://cetax.com.br/modelos-preditivos/",
+            "descricao": "Modelos Preditivos: O Que São, Como Funcionam e Onde São Aplicados Introdução Os modelos preditivos estão no centro da revolução dos dados. Eles permitem que",
+            "data": "maio 3, 2026",
+            "categoria": "Engenharia de Dados",
+            "fonte": "Cetax"
+        },
+        {
+            "titulo": "IA na Tomada de Decisões: Como Empresas Usam Inteligência Artificial para Escalar Resultados",
+            "link": "https://cetax.com.br/ia-na-tomada-de-decisoes/",
+            "descricao": "IA na Tomada de Decisões: Como as Empresas Estão Usando Inteligência Artificial para Escalar Resultados A IA na tomada de decisões se tornou um dos",
+            "data": "maio 3, 2026",
+            "categoria": "Engenharia de Dados",
+            "fonte": "Cetax"
+        }
+    ]
+}
