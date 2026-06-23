@@ -1,43 +1,43 @@
 {
-    "ultima_atualizacao": "2026-05-03 22:22:41",
+    "ultima_atualizacao": "2026-06-23 11:25:09",
     "noticias": [
         {
-            "titulo": "Sistemas de Recomendação: Como Netflix, Spotify e Amazon Acertam o Que Você Quer",
-            "link": "https://cetax.com.br/sistemas-de-recomendacao/",
-            "descricao": "Sistemas de Recomendação: Como Funcionam e Por Que São Essenciais Introdução Os sistemas de recomendação influenciam o que assistimos, ouvimos, compramos e até o que",
-            "data": "maio 3, 2026",
+            "titulo": "Resolução Conjunta 18 do Banco Central (Bacen): guia definitivo sobre qualidade da informação e governança de dados",
+            "link": "https://cetax.com.br/resolucao-conjunta-18-banco-central/",
+            "descricao": "Resolução Conjunta 18 do Banco Central (Bacen): guia definitivo sobre qualidade da informação e governança de dados A Resolução Conjunta 18 do Banco Central (Bacen),",
+            "data": "junho 20, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
         {
-            "titulo": "IA Generativa: Como Funciona e Por Que Está Transformando Todas as Indústrias",
-            "link": "https://cetax.com.br/ia-generativa/",
-            "descricao": "IA Generativa: Como Funciona e Por Que Está Transformando o Mundo Introdução A IA generativa revolucionou a forma como criamos conteúdo, escrevemos textos, geramos imagens,",
-            "data": "maio 3, 2026",
+            "titulo": "O que é Data Analytics e por que é importante? (2024)",
+            "link": "https://cetax.com.br/o-que-e-data-analytics/",
+            "descricao": "O que é Data Analytics e por que é importante? O Data Analytics, ou Análise de Dados, é o processo de examinar grandes volumes de",
+            "data": "junho 10, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
         {
-            "titulo": "Processamento de Linguagem Natural (PLN): Conceitos, História e Aplicações Práticas",
-            "link": "https://cetax.com.br/processamento-de-linguagem-natural/",
-            "descricao": "Processamento de Linguagem Natural: História, Conceitos e Aplicações Introdução O Processamento de Linguagem Natural (PLN) — ou NLP (Natural Language Processing) — é uma área",
-            "data": "maio 3, 2026",
+            "titulo": "Conectar Power BI com SQL Server",
+            "link": "https://cetax.com.br/conectar-power-bi-com-sql-server/",
+            "descricao": "Como conectar Power BI com SQL Server Nesse artigo simples vamos demonstrar como conectar o Power BI Com SQL Server, a conexão com banco de",
+            "data": "junho 10, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
         {
-            "titulo": "Modelos Preditivos: O que São, Como Funcionam e Onde São Usados",
-            "link": "https://cetax.com.br/modelos-preditivos/",
-            "descricao": "Modelos Preditivos: O Que São, Como Funcionam e Onde São Aplicados Introdução Os modelos preditivos estão no centro da revolução dos dados. Eles permitem que",
-            "data": "maio 3, 2026",
+            "titulo": "Power BI: Como extrair dados de um arquivo TXT",
+            "link": "https://cetax.com.br/conectar-power-bi-com-arquivo-txt/",
+            "descricao": "Nesse Tutorial Simples vamos mostrar como conectar power bi com arquivo txt para extração de dados, lembrando que poderia ser um arquivo CSV ou outro",
+            "data": "junho 10, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
         {
-            "titulo": "IA na Tomada de Decisões: Como Empresas Usam Inteligência Artificial para Escalar Resultados",
-            "link": "https://cetax.com.br/ia-na-tomada-de-decisoes/",
-            "descricao": "IA na Tomada de Decisões: Como as Empresas Estão Usando Inteligência Artificial para Escalar Resultados A IA na tomada de decisões se tornou um dos",
-            "data": "maio 3, 2026",
+            "titulo": "Power BI com Excel – Como Conectar| Blog Cetax Treinamentos de BI",
+            "link": "https://cetax.com.br/conectar-power-bi-com-excel/",
+            "descricao": "Power BI com Excel – O que é Power BI? Nessa página vamos falar como o Power BI com Excel pode ajudar a criar relatórios",
+            "data": "junho 10, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         }
