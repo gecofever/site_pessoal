@@ -120,3 +120,23 @@ with ia_col2:
         
         A meta é transformar a forma como entregamos suporte e orientação personalizada com IA avançada.
         """)
+
+    with st.container(border=True):
+        st.image(".llm/cora_pessoal.png", width=120)
+        st.subheader("CORA - Assistente Financeiro Pessoal")
+        st.markdown(
+            "Assistente financeiro inteligente com IA para controle financeiro pessoal completo."
+        )
+        st.markdown("""
+        **Funcionalidades:**
+        - ✔ Controle de gastos pessoais
+        - ✔ Lembrete de pagamentos agendados
+        - ✔ Análise de investimentos em renda fixa
+        - ✔ Alerta de gastos pessoais
+        - ✔ Acompanhamento de aplicações
+        - ✔ Análise assistida por inteligência artificial
+        """)
+        st.markdown("""
+        **🛠️ Stack:**
+        - Python, Streamlit, PostgreSQL, OpenAI API
+        """)
