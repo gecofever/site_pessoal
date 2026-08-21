@@ -30,11 +30,7 @@ st.divider()
 col1, col2 = st.columns([1, 2])
 
 with col1:
-    st.markdown("""
-    <div style="background: white; border-radius: 10px; padding: 20px; text-align: center;">
-        <img src="app/assets/dp-900.JPG" width="100%">
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("app/assets/dp-900.JPG", use_container_width=True)
 
 with col2:
     st.subheader("Microsoft Certified: Azure Data Fundamentals (DP-900)")
