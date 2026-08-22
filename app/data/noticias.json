@@ -2,46 +2,6 @@
     "ultima_atualizacao": "2026-08-21 21:50:35",
     "noticias": [
         {
-            "titulo": "Skip to main content",
-            "link": "#main",
-            "descricao": "Discover how to become a data engineer and learn the essential skills. Develop your knowledge and portfolio to prepare for the data engineer interview.",
-            "data": "21/08/2026",
-            "categoria": "Data Engineering",
-            "fonte": "DataCamp"
-        },
-        {
-            "titulo": "English",
-            "link": "https://www.datacamp.com/blog/category/data-engineering",
-            "descricao": "Sem descrição disponível.",
-            "data": "21/08/2026",
-            "categoria": "Data Engineering",
-            "fonte": "DataCamp"
-        },
-        {
-            "titulo": "More Information",
-            "link": "https://support.datacamp.com/hc/en-us/articles/21821832799255-Languages-Available-on-DataCamp",
-            "descricao": "Sem descrição disponível.",
-            "data": "21/08/2026",
-            "categoria": "Data Engineering",
-            "fonte": "DataCamp"
-        },
-        {
-            "titulo": "Blogs",
-            "link": "https://www.datacamp.com/blog",
-            "descricao": "Sem descrição disponível.",
-            "data": "21/08/2026",
-            "categoria": "Data Engineering",
-            "fonte": "DataCamp"
-        },
-        {
-            "titulo": "Tutorials",
-            "link": "https://www.datacamp.com/tutorial",
-            "descricao": "Sem descrição disponível.",
-            "data": "21/08/2026",
-            "categoria": "Data Engineering",
-            "fonte": "DataCamp"
-        },
-        {
             "titulo": "Resolução Conjunta 18 do Banco Central (Bacen): guia definitivo sobre qualidade da informação e governança de dados",
             "link": "https://cetax.com.br/resolucao-conjunta-18-banco-central/",
             "descricao": "Resolução Conjunta 18 do Banco Central (Bacen): guia definitivo sobre qualidade da informação e governança de dados A Resolução Conjunta 18 do Banco Central (Bacen),",
