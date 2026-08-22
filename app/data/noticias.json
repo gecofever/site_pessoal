@@ -1,11 +1,51 @@
 {
-    "ultima_atualizacao": "2026-06-23 11:25:09",
+    "ultima_atualizacao": "2026-08-21 21:50:35",
     "noticias": [
+        {
+            "titulo": "Skip to main content",
+            "link": "#main",
+            "descricao": "Discover how to become a data engineer and learn the essential skills. Develop your knowledge and portfolio to prepare for the data engineer interview.",
+            "data": "21/08/2026",
+            "categoria": "Data Engineering",
+            "fonte": "DataCamp"
+        },
+        {
+            "titulo": "English",
+            "link": "https://www.datacamp.com/blog/category/data-engineering",
+            "descricao": "Sem descrição disponível.",
+            "data": "21/08/2026",
+            "categoria": "Data Engineering",
+            "fonte": "DataCamp"
+        },
+        {
+            "titulo": "More Information",
+            "link": "https://support.datacamp.com/hc/en-us/articles/21821832799255-Languages-Available-on-DataCamp",
+            "descricao": "Sem descrição disponível.",
+            "data": "21/08/2026",
+            "categoria": "Data Engineering",
+            "fonte": "DataCamp"
+        },
+        {
+            "titulo": "Blogs",
+            "link": "https://www.datacamp.com/blog",
+            "descricao": "Sem descrição disponível.",
+            "data": "21/08/2026",
+            "categoria": "Data Engineering",
+            "fonte": "DataCamp"
+        },
+        {
+            "titulo": "Tutorials",
+            "link": "https://www.datacamp.com/tutorial",
+            "descricao": "Sem descrição disponível.",
+            "data": "21/08/2026",
+            "categoria": "Data Engineering",
+            "fonte": "DataCamp"
+        },
         {
             "titulo": "Resolução Conjunta 18 do Banco Central (Bacen): guia definitivo sobre qualidade da informação e governança de dados",
             "link": "https://cetax.com.br/resolucao-conjunta-18-banco-central/",
             "descricao": "Resolução Conjunta 18 do Banco Central (Bacen): guia definitivo sobre qualidade da informação e governança de dados A Resolução Conjunta 18 do Banco Central (Bacen),",
-            "data": "junho 20, 2026",
+            "data": "agosto 19, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
@@ -13,7 +53,7 @@
             "titulo": "O que é Data Analytics e por que é importante? (2024)",
             "link": "https://cetax.com.br/o-que-e-data-analytics/",
             "descricao": "O que é Data Analytics e por que é importante? O Data Analytics, ou Análise de Dados, é o processo de examinar grandes volumes de",
-            "data": "junho 10, 2026",
+            "data": "agosto 9, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
@@ -21,7 +61,7 @@
             "titulo": "Conectar Power BI com SQL Server",
             "link": "https://cetax.com.br/conectar-power-bi-com-sql-server/",
             "descricao": "Como conectar Power BI com SQL Server Nesse artigo simples vamos demonstrar como conectar o Power BI Com SQL Server, a conexão com banco de",
-            "data": "junho 10, 2026",
+            "data": "agosto 9, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
@@ -29,7 +69,7 @@
             "titulo": "Power BI: Como extrair dados de um arquivo TXT",
             "link": "https://cetax.com.br/conectar-power-bi-com-arquivo-txt/",
             "descricao": "Nesse Tutorial Simples vamos mostrar como conectar power bi com arquivo txt para extração de dados, lembrando que poderia ser um arquivo CSV ou outro",
-            "data": "junho 10, 2026",
+            "data": "agosto 9, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         },
@@ -37,7 +77,7 @@
             "titulo": "Power BI com Excel – Como Conectar| Blog Cetax Treinamentos de BI",
             "link": "https://cetax.com.br/conectar-power-bi-com-excel/",
             "descricao": "Power BI com Excel – O que é Power BI? Nessa página vamos falar como o Power BI com Excel pode ajudar a criar relatórios",
-            "data": "junho 10, 2026",
+            "data": "agosto 9, 2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Cetax"
         }

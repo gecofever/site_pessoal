@@ -138,5 +138,5 @@ with ia_col2:
         """)
         st.markdown("""
         **🛠️ Stack:**
-        - Python, Streamlit, PostgreSQL, OpenAI API
+        - Python, Django, React, Tailwind, PostgreSQL, API REST
         """)
