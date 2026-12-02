@@ -1,7 +1,8 @@
 """Testes de contrato para o CSS global.
 
 Verifica que _CSS é um único bloco <style>...</style> sem <link> antes,
-para evitar que o CommonMark quebre o bloco HTML em linhas em branco.
+que o CSS é injetado via st.html (não st.markdown) e que theme.py
+não usa unsafe_allow_html em nenhum ponto.
 """
 from __future__ import annotations
 
@@ -14,6 +15,8 @@ if APP_DIR not in sys.path:
     sys.path.insert(0, APP_DIR)
 
 import ui.theme as theme
+
+THEME_SRC = Path(__file__).resolve().parent.parent / "app" / "ui" / "theme.py"
 
 
 def test_css_starts_with_style():
@@ -30,3 +33,10 @@ def test_css_no_link_tag():
 
 def test_css_has_import():
     assert "@import" in theme._CSS
+
+
+def test_theme_no_unsafe_allow_html():
+    source = THEME_SRC.read_text()
+    assert "unsafe_allow_html" not in source, (
+        "theme.py still uses unsafe_allow_html — replace with st.html"
+    )

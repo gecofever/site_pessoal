@@ -367,49 +367,44 @@ def setup_page(page_title: str) -> None:
     )
 
     # CSS global — injetado em toda execução (sem guard) para persistir entre navegações.
-    st.markdown(_CSS, unsafe_allow_html=True)
+    st.html(_CSS)
 
 
 def page_header(kicker: str, title: str, lead: str | None = None) -> None:
     """Cabeçalho de página: kicker mono, título e lead opcional."""
-    st.markdown(
+    st.html(
         textwrap.dedent("""
         <div class="kicker">{kicker}</div>
         <h1>{title}</h1>
         """).format(kicker=kicker, title=title),
-        unsafe_allow_html=True,
     )
     if lead:
-        st.markdown(
+        st.html(
             textwrap.dedent("""
             <div class="lead">{lead}</div>
             """).format(lead=lead),
-            unsafe_allow_html=True,
         )
 
 
 def section(kicker: str, title: str | None = None, lead: str | None = None) -> None:
     """Abre seção com divisor, kicker e (opcionalmente) título e lead."""
-    st.markdown('<div class="section-divider"></div>', unsafe_allow_html=True)
-    st.markdown(
+    st.html('<div class="section-divider"></div>')
+    st.html(
         textwrap.dedent("""
         <div class="kicker">{kicker}</div>
         """).format(kicker=kicker),
-        unsafe_allow_html=True,
     )
     if title:
-        st.markdown(
+        st.html(
             textwrap.dedent("""
             <h2>{title}</h2>
             """).format(title=title),
-            unsafe_allow_html=True,
         )
     if lead:
-        st.markdown(
+        st.html(
             textwrap.dedent("""
             <div class="lead">{lead}</div>
             """).format(lead=lead),
-            unsafe_allow_html=True,
         )
 
 
@@ -425,7 +420,7 @@ def chips(items: list[str], kind: str = "blue") -> str:
     html = textwrap.dedent("""
     <div class="chips-wrap">{inner}</div>
     """).format(inner=inner)
-    st.markdown(html, unsafe_allow_html=True)
+    st.html(html)
     return html
 
 
@@ -434,7 +429,7 @@ def badge(text: str, kind: str = "blue") -> str:
     html = textwrap.dedent("""
     <span class="badge badge-{kind}">{text}</span>
     """).format(kind=kind, text=text)
-    st.markdown(html, unsafe_allow_html=True)
+    st.html(html)
     return html
 
 
@@ -449,7 +444,7 @@ def metric_row(items: list[tuple[str, str]]) -> None:
         </div>
         """).format(value=value, label=label)
     html += "</div>"
-    st.markdown(html, unsafe_allow_html=True)
+    st.html(html)
 
 
 def timeline(entries: list[dict]) -> None:
@@ -471,17 +466,16 @@ def timeline(entries: list[dict]) -> None:
             body=entry.get("body", ""),
         )
     html += "</div>"
-    st.markdown(html, unsafe_allow_html=True)
+    st.html(html)
 
 
 def footer() -> None:
     """Rodapé global."""
-    st.markdown(
+    st.html(
         textwrap.dedent("""
         <div class="footer">
             Germano Nascimento · Campina Grande, PB ·
             <a href="mailto:nascimento.germano@gmail.com">nascimento.germano@gmail.com</a>
         </div>
         """),
-        unsafe_allow_html=True,
     )
