@@ -13,11 +13,9 @@ from ui.theme import (  # noqa: E402
     badge,
     chips,
     footer,
-    metric_row,
     page_header,
     section,
     setup_page,
-    timeline,
 )
 
 setup_page("Projetos | Germano Nascimento")

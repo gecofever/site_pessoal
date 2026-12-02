@@ -9,11 +9,7 @@ if str(_app_dir) not in sys.path:
     sys.path.insert(0, str(_app_dir))
 
 from ui.theme import (  # noqa: E402
-    asset,
-    badge,
-    chips,
     footer,
-    metric_row,
     page_header,
     section,
     setup_page,
@@ -100,7 +96,7 @@ with st.container(border=True):
     st.markdown("### CORA Finanças")
     st.markdown("Fundador e desenvolvedor")
     st.markdown("SaaS de análise de investimentos em renda fixa, em produção com assinatura, pagamento e IA.")
-    st.markdown("[Ver o projeto →](6_Projetos)")
+    st.markdown("[Ver o projeto →](/Projetos)")
 
 
 # ---------------------------------------------------------------------------

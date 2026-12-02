@@ -9,15 +9,10 @@ if str(_app_dir) not in sys.path:
     sys.path.insert(0, str(_app_dir))
 
 from ui.theme import (  # noqa: E402
-    asset,
-    badge,
-    chips,
     footer,
-    metric_row,
     page_header,
     section,
     setup_page,
-    timeline,
 )
 
 setup_page("Formação | Germano Nascimento")

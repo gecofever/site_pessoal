@@ -13,14 +13,9 @@ if str(_app_dir) not in sys.path:
 
 from ui.theme import (  # noqa: E402
     asset,
-    badge,
-    chips,
     footer,
-    metric_row,
     page_header,
-    section,
     setup_page,
-    timeline,
 )
 
 setup_page("Contato | Germano Nascimento")
@@ -39,11 +34,21 @@ page_header(
 # ---------------------------------------------------------------------------
 # Função de envio de e-mail
 # ---------------------------------------------------------------------------
+def _credenciais():
+    try:
+        app = st.secrets["EMAIL_APP"]
+        senha = st.secrets["EMAIL_PASSWORD"]
+    except Exception:
+        return None, None
+    if not app or not senha:
+        return None, None
+    return app, senha
+
+
 def enviar_email(nome, email_remetente, assunto, mensagem):
     EMAIL_DESTINO = "nascimento.germano@gmail.com"
 
-    EMAIL_APP = st.secrets.get("EMAIL_APP")
-    EMAIL_PASSWORD = st.secrets.get("EMAIL_PASSWORD")
+    EMAIL_APP, EMAIL_PASSWORD = _credenciais()
 
     if not EMAIL_APP or not EMAIL_PASSWORD:
         return False, "credenciais_faltando"
@@ -107,10 +112,8 @@ with col2:
     st.markdown("### Me mande uma mensagem")
 
     # Verificar credenciais antes de mostrar o formulário
-    try:
-        EMAIL_APP = st.secrets["EMAIL_APP"]
-        EMAIL_PASSWORD = st.secrets["EMAIL_PASSWORD"]
-    except (KeyError, Exception):
+    EMAIL_APP, EMAIL_PASSWORD = _credenciais()
+    if EMAIL_APP is None:
         st.error("Formulário indisponível: credenciais de envio não configuradas.")
     else:
         with st.form("contact_form"):
