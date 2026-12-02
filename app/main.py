@@ -53,10 +53,7 @@ badge("ABERTO A OPORTUNIDADES EM IA E ENGENHARIA DE DADOS", kind="green")
 col_projects, col_cv, col_contact = st.columns(3)
 
 with col_projects:
-    if (_app_dir / "pages" / "6_Projetos.py").exists():
-        st.page_link("pages/6_Projetos.py", label="Ver projetos", width="stretch")
-    else:
-        st.button("Ver projetos", disabled=True, width="stretch")
+    st.page_link("pages/6_Projetos.py", label="Ver projetos", width="stretch")
 
 with col_cv:
     _cv_path = Path(asset("cv", "germano-nascimento-cv.pdf"))
@@ -139,8 +136,7 @@ with _col_text:
         type="primary",
         width="stretch",
     )
-    if (_app_dir / "pages" / "6_Projetos.py").exists():
-        st.page_link("pages/6_Projetos.py", label="Ver todos os projetos", width="stretch")
+    st.page_link("pages/6_Projetos.py", label="Ver todos os projetos", width="stretch")
 
 
 # ---------------------------------------------------------------------------
@@ -163,3 +159,9 @@ chips([
     "React",
     "LLMs",
 ])
+
+
+# ---------------------------------------------------------------------------
+# 7. Rodapé (última instrução da página)
+# ---------------------------------------------------------------------------
+footer()

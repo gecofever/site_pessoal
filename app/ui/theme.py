@@ -118,24 +118,20 @@ section[data-testid="stSidebar"] {
     border-right: 1px solid var(--border);
 }
 
-/* Marca no topo da sidebar */
-.sidebar-brand {
-    padding: 1.25rem 1rem;
+/* Marca no topo da sidebar via pseudo-elemento do nav */
+[data-testid="stSidebarNav"]::before {
+    content: "Germano Nascimento\A Dados · IA · Backend";
+    white-space: pre-line;
+    display: block;
+    padding: 0 1rem 1rem 1rem;
+    margin-bottom: .75rem;
     border-bottom: 1px solid var(--border);
-    margin-bottom: 0.75rem;
-}
-.sidebar-brand-name {
-    font-size: 1.05rem;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
     font-weight: 600;
+    line-height: 1.45;
     color: var(--text);
-    line-height: 1.2;
-}
-.sidebar-brand-tag {
-    font-family: "JetBrains Mono", monospace;
-    font-size: 0.72rem;
-    color: var(--muted);
-    margin-top: 0.35rem;
-    letter-spacing: 0.02em;
+    letter-spacing: -0.01em;
 }
 
 /* Itens do nav da sidebar: sem emoji e item ativo com barra azul à esquerda */
@@ -150,6 +146,14 @@ section[data-testid="stSidebar"] .stPageLinkContainer a,
 [data-testid="stSidebarNavLink"][aria-current="page"] {
     background-color: rgba(76, 141, 255, 0.08) !important;
     border-left: 2px solid var(--blue);
+}
+
+/* ---------- Largura máxima ---------- */
+div[data-testid="stMainBlockContainer"], section.main .block-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
 }
 
 /* ---------- Kicker (mono, barra 2px azul) ---------- */
@@ -326,6 +330,14 @@ section[data-testid="stSidebar"] .stPageLinkContainer a,
     margin: 0 auto;
 }
 
+/* ---------- Card tracejado (EM BREVE) ---------- */
+.dashed-card {
+    border: 2px dashed var(--border-strong);
+    border-radius: var(--radius-card);
+    padding: 20px;
+    background-color: var(--surface);
+}
+
 /* ---------- Footer ---------- */
 .footer {
     margin-top: 4rem;
@@ -346,7 +358,10 @@ section[data-testid="stSidebar"] .stPageLinkContainer a,
 # ---------------------------------------------------------------------------
 
 def setup_page(page_title: str) -> None:
-    """Configura a página, injeta CSS global, renderiza sidebar e footer."""
+    """Configura a página e injeta CSS global.
+
+    NÃO renderiza rodapé — cada página chama footer() como última instrução.
+    """
     # PRIMEIRO comando Streamlit — antes de qualquer st.markdown / st.write.
     st.set_page_config(
         layout="wide",
@@ -354,25 +369,8 @@ def setup_page(page_title: str) -> None:
         page_title=page_title,
     )
 
-    # CSS global (única injeção por sessão)
-    if not st.session_state.get("_niobe_css_injected"):
-        st.markdown(_CSS, unsafe_allow_html=True)
-        st.session_state["_niobe_css_injected"] = True
-
-    # Sidebar — bloco de marca
-    with st.sidebar:
-        st.markdown(
-            textwrap.dedent("""
-            <div class="sidebar-brand">
-                <div class="sidebar-brand-name">Germano Nascimento</div>
-                <div class="sidebar-brand-tag">Dados · IA · Backend</div>
-            </div>
-            """),
-            unsafe_allow_html=True,
-        )
-
-    # Rodapé — vem ao final da página
-    footer()
+    # CSS global — injetado em toda execução (sem guard) para persistir entre navegações.
+    st.markdown(_CSS, unsafe_allow_html=True)
 
 
 def page_header(kicker: str, title: str, lead: str | None = None) -> None:
