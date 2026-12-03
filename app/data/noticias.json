@@ -1,5 +1,5 @@
 {
-    "ultima_atualizacao": "2026-12-03 07:33:13",
+    "ultima_atualizacao": "2026-12-03 07:33:37",
     "noticias": [
         {
             "titulo": "Rewind incremental com Spark Declarative Pipelines",
@@ -13,7 +13,7 @@
         {
             "titulo": "Apresentando o agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL",
             "link": "https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/",
-            "descricao": "Agente analisa jobs concluídos e sugere otimizações de custo ou desempenho em minutos, com base em dados reais.",
+            "descricao": "Agente disponível geralmente analisa jobs concluídos e sugere otimizações de custo ou desempenho em minutos.",
             "data": "18/11/2026",
             "categoria": "Plataforma",
             "fonte": "AWS Big Data",
@@ -22,7 +22,7 @@
         {
             "titulo": "Calendário de Advento do Enterprise RAG: 24 dias para montar um pipeline perfeito",
             "link": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
-            "descricao": "Calendário de 24 dias com tópicos de parsing, recuperação, geração validada e agentes controlados para RAG.",
+            "descricao": "Calendário de 24 dias para engenheiros de IA abordar parsing, recuperação, geração validada e agentes controlados.",
             "data": "01/12/2026",
             "categoria": "IA Aplicada",
             "fonte": "Towards Data Science",
