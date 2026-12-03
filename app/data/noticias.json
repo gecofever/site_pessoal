@@ -1,10 +1,10 @@
 {
-    "ultima_atualizacao": "2026-12-03 07:32:29",
+    "ultima_atualizacao": "2026-12-03 07:32:56",
     "noticias": [
         {
             "titulo": "Rewind incremental com Spark Declarative Pipelines",
             "link": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
-            "descricao": "Permite corrigir pipelines Spark incrementais sem reprocessar dados já processados, otimizando custos e tempo.",
+            "descricao": "Uma solução para corrigir pipelines incrementais que falharam, permitindo reprocessamento seletivo sem recomeçar do zero.",
             "data": "02/12/2026",
             "categoria": "Engenharia de Dados",
             "fonte": "Databricks",
@@ -13,20 +13,20 @@
         {
             "titulo": "Apresentando o agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL",
             "link": "https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/",
-            "descricao": "Agente analisa jobs Spark concluídos e recomenda otimizações de custo ou desempenho em minutos, com base em dados reais.",
+            "descricao": "Agente de otimização do Apache Spark está disponível para EMR Serverless e AWS Glue ETL, oferecendo recomendações de custo e desempenho em minutos.",
             "data": "18/11/2026",
             "categoria": "Plataforma",
             "fonte": "AWS Big Data",
             "titulo_original": "Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL"
         },
         {
-            "titulo": "AWS Context está disponível com grafos compartilhados gratuitos para agentes de negócio",
-            "link": "https://www.infoq.com/news/2026/12/aws-context-ga/",
-            "descricao": "Serviço cria mapa de relações entre dados, termos e regras da empresa, permitindo que agentes consultem o grafo diretamente.",
-            "data": "02/12/2026",
+            "titulo": "Calendário de Advento do Enterprise RAG: 24 dias para montar um pipeline perfeito",
+            "link": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
+            "descricao": "Calendário de 24 dias para engenheiros de IA com tópicos de parsing, recuperação, geração validada e agentes controlados.",
+            "data": "01/12/2026",
             "categoria": "IA Aplicada",
-            "fonte": "InfoQ AI/ML",
-            "titulo_original": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents"
+            "fonte": "Towards Data Science",
+            "titulo_original": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline"
         }
     ]
 }
