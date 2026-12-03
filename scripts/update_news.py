@@ -510,10 +510,21 @@ def traduzir(noticias: list[dict[str, Any]]) -> None:
     print(f"[ok] textos traduzidos com {MODELO_IA}")
 
 
-def _fontes_da_rodada_anterior(destino: Path) -> set[str]:
+def _fontes_da_rodada_anterior(destino: Path, idade_minima_dias: float = 6.0) -> set[str]:
+    """Fontes da rodada anterior, só se ela já tem uma semana.
+
+    Evita que duas execuções seguidas no mesmo dia fiquem trocando a seleção.
+    """
     try:
         anterior = json.loads(destino.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+    try:
+        quando = datetime.strptime(anterior["ultima_atualizacao"], "%Y-%m-%d %H:%M:%S")
+        quando = quando.replace(tzinfo=timezone(timedelta(hours=-3)))
+    except (KeyError, ValueError):
+        return set()
+    if (datetime.now(timezone.utc) - quando).total_seconds() / 86400 < idade_minima_dias:
         return set()
     return {n.get("fonte", "") for n in anterior.get("noticias", []) if n.get("fonte")}
 

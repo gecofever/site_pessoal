@@ -3,7 +3,7 @@
 import json
 import sys
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -203,3 +203,29 @@ def test_traduzir_ignora_resposta_invalida(monkeypatch):
     noticias = [{"titulo": "English title", "descricao": "English summary"}]
     un.traduzir(noticias)
     assert noticias[0]["titulo"] == "English title"
+
+
+def test_fontes_anteriores_ignoradas_se_rodada_e_recente(tmp_path):
+    destino = tmp_path / "noticias.json"
+    recente = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=-3)))
+    destino.write_text(
+        json.dumps(
+            {
+                "ultima_atualizacao": recente.strftime("%Y-%m-%d %H:%M:%S"),
+                "noticias": [{"fonte": "Databricks"}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert un._fontes_da_rodada_anterior(destino) == set()
+    antigo = recente - timedelta(days=8)
+    destino.write_text(
+        json.dumps(
+            {
+                "ultima_atualizacao": antigo.strftime("%Y-%m-%d %H:%M:%S"),
+                "noticias": [{"fonte": "Databricks"}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert un._fontes_da_rodada_anterior(destino) == {"Databricks"}
