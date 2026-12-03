@@ -58,6 +58,10 @@ else:
     data_fmt = "data desconhecida"
 
 st.markdown(f"**Última coleta:** {data_fmt}")
+st.caption(
+    "Fontes: Databricks, AWS Big Data, AWS Machine Learning, dbt Labs, "
+    "InfoQ, Alura e Towards Data Science · seleção semanal, no máximo três itens."
+)
 
 
 # ---------------------------------------------------------------------------
