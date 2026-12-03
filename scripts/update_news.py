@@ -480,7 +480,7 @@ def traduzir(noticias: list[dict[str, Any]]) -> None:
                     {"role": "system", "content": instrucao},
                     {"role": "user", "content": json.dumps(entrada, ensure_ascii=False)},
                 ],
-                "temperature": 0.1,
+                "temperature": 0.0,
                 "max_tokens": 800,
             },
             timeout=60,
@@ -570,7 +570,9 @@ def main(argv: list[str] | None = None) -> int:
         anterior_json = json.loads(destino.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         pass
-    if anterior_json.get("noticias") == resultado["noticias"]:
+    if [n.get("link") for n in anterior_json.get("noticias", [])] == [
+        n["link"] for n in resultado["noticias"]
+    ]:
         print("[info] mesmas notícias da rodada anterior; JSON preservado")
         return 0
 
