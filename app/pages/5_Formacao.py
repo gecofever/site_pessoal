@@ -23,7 +23,7 @@ setup_page("Formação | Germano Nascimento")
 # ---------------------------------------------------------------------------
 page_header(
     "FORMAÇÃO",
-    "Base técnica, depois especialização",
+    "Base técnica e especialização",
     "Engenharia mecânica e gestão primeiro; dados e IA agora.",
 )
 

@@ -24,7 +24,7 @@ setup_page("Sobre Mim | Germano Nascimento")
 # ---------------------------------------------------------------------------
 page_header(
     "SOBRE",
-    "Do chão de fábrica ao dado em produção",
+    "Dados em produção e Inteligência Artificial",
     "Comecei em gestão e engenharia mecânica; hoje construo os sistemas que transformam dado operacional em decisão.",
 )
 
@@ -78,16 +78,6 @@ with c3:
     with st.container(border=True):
         st.markdown("### Do dado ao produto")
         st.markdown("Pipeline, dashboard, API ou agente: o entregável é o que roda em produção.")
-
-
-# ---------------------------------------------------------------------------
-# AGORA
-# ---------------------------------------------------------------------------
-section("AGORA")
-st.markdown(
-    "Foco em AI Engineer: LLMs em produto, avaliação de agentes e engenharia de dados "
-    "em cloud (Databricks, Delta Lake)."
-)
 
 
 # ---------------------------------------------------------------------------
