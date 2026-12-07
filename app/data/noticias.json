@@ -1,32 +1,32 @@
 {
-    "ultima_atualizacao": "2026-12-03 07:33:37",
+    "ultima_atualizacao": "2026-12-07 07:01:08",
     "noticias": [
         {
-            "titulo": "Rewind incremental com Spark Declarative Pipelines",
-            "link": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
-            "descricao": "Permite corrigir pipelines incrementais sem reprocessar dados já processados, otimizando custos e tempo.",
-            "data": "02/12/2026",
-            "categoria": "Engenharia de Dados",
-            "fonte": "Databricks",
-            "titulo_original": "Incremental rewind with Spark Declarative Pipelines"
-        },
-        {
-            "titulo": "Apresentando o agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL",
+            "titulo": "Apresentação do agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL",
             "link": "https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/",
-            "descricao": "Agente disponível geralmente analisa jobs concluídos e sugere otimizações de custo ou desempenho em minutos.",
+            "descricao": "O agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL está disponível. Analisa jobs concluídos e recomenda otimizações em minutos.",
             "data": "18/11/2026",
             "categoria": "Plataforma",
             "fonte": "AWS Big Data",
             "titulo_original": "Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL"
         },
         {
-            "titulo": "Calendário de Advento do Enterprise RAG: 24 dias para montar um pipeline perfeito",
-            "link": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
-            "descricao": "Calendário de 24 dias para engenheiros de IA abordar parsing, recuperação, geração validada e agentes controlados.",
-            "data": "01/12/2026",
+            "titulo": "Azure HorizonDB atinge disponibilidade geral com busca vetorial e funções de IA no PostgreSQL",
+            "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
+            "descricao": "A versão geral do Azure HorizonDB, banco PostgreSQL compatível com computação e armazenamento desacoplados, está disponível em 13 regiões.",
+            "data": "04/12/2026",
             "categoria": "IA Aplicada",
-            "fonte": "Towards Data Science",
-            "titulo_original": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline"
+            "fonte": "InfoQ AI/ML",
+            "titulo_original": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions inside PostgreSQ"
+        },
+        {
+            "titulo": "Como parceiros utilizam o ramificamento do Lakebase Postgres no Azure Databricks",
+            "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+            "descricao": "O ramificamento do Lakebase oferece aos parceiros um ambiente seguro para desenvolver e depurar agentes de IA com dados reais de clientes.",
+            "data": "04/12/2026",
+            "categoria": "Plataforma",
+            "fonte": "Databricks",
+            "titulo_original": "How partners use Lakebase Postgres branching on Azure Databricks"
         }
     ]
 }
