@@ -1,32 +1,32 @@
 {
-    "ultima_atualizacao": "2026-12-07 07:01:08",
+    "ultima_atualizacao": "2026-12-14 07:00:59",
     "noticias": [
         {
-            "titulo": "Apresentação do agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL",
-            "link": "https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/",
-            "descricao": "O agente de otimização do Apache Spark para Amazon EMR Serverless e AWS Glue ETL está disponível. Analisa jobs concluídos e recomenda otimizações em minutos.",
-            "data": "18/11/2026",
-            "categoria": "Plataforma",
+            "titulo": "Transforme data lakes in place com Amazon Redshift e Apache Iceberg v3",
+            "link": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
+            "descricao": "Amazon Redshift suporta Apache Iceberg v3, permitindo evoluir, rastrear e atualizar tabelas de data lake abertas in-place com SQL.",
+            "data": "10/12/2026",
+            "categoria": "Engenharia de Dados",
             "fonte": "AWS Big Data",
-            "titulo_original": "Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL"
+            "titulo_original": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3"
         },
         {
-            "titulo": "Azure HorizonDB atinge disponibilidade geral com busca vetorial e funções de IA no PostgreSQL",
-            "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
-            "descricao": "A versão geral do Azure HorizonDB, banco PostgreSQL compatível com computação e armazenamento desacoplados, está disponível em 13 regiões.",
-            "data": "04/12/2026",
+            "titulo": "Como Commonwealth Bank of Australia construiu lineage de dados agente",
+            "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+            "descricao": "Commonwealth Bank of Australia e AWS Generative AI Innovation Center criaram CommDataIQ, app de lineage de dados agente em Amazon Bedrock AgentCore e Amazon Neptune Analytics.",
+            "data": "07/12/2026",
             "categoria": "IA Aplicada",
-            "fonte": "InfoQ AI/ML",
-            "titulo_original": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions inside PostgreSQ"
+            "fonte": "AWS Machine Learning",
+            "titulo_original": "How Commonwealth Bank of Australia built agentic data lineage"
         },
         {
-            "titulo": "Como parceiros utilizam o ramificamento do Lakebase Postgres no Azure Databricks",
-            "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-            "descricao": "O ramificamento do Lakebase oferece aos parceiros um ambiente seguro para desenvolver e depurar agentes de IA com dados reais de clientes.",
-            "data": "04/12/2026",
-            "categoria": "Plataforma",
+            "titulo": "Bosch e Databricks: Modelando a cadeia de valor de manufatura inteligente",
+            "link": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+            "descricao": "Fabricantes investiram em plataformas de dados, IA e governança para enfrentar desafios...",
+            "data": "11/12/2026",
+            "categoria": "Engenharia de Dados",
             "fonte": "Databricks",
-            "titulo_original": "How partners use Lakebase Postgres branching on Azure Databricks"
+            "titulo_original": "Bosch and Databricks: Shaping the intelligent manufacturing value chain"
         }
     ]
 }
