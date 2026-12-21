@@ -1,32 +1,32 @@
 {
-    "ultima_atualizacao": "2026-12-14 07:00:59",
+    "ultima_atualizacao": "2026-12-21 07:00:37",
     "noticias": [
         {
-            "titulo": "Transforme data lakes in place com Amazon Redshift e Apache Iceberg v3",
+            "titulo": "AWS apresenta pré-visualização da integração Aurora PostgreSQL com S3 Tables",
+            "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/",
+            "descricao": "A AWS lançou uma integração totalmente gerenciada entre Amazon Aurora PostgreSQL e Amazon S3 Tables, atualmente em fase de pré-visualização.",
+            "data": "15/12/2026",
+            "categoria": "Engenharia de Dados",
+            "fonte": "InfoQ AI/ML",
+            "titulo_original": "AWS Previews Aurora PostgreSQL Integration with S3 Tables"
+        },
+        {
+            "titulo": "Transforme seus data lakes in-place com Amazon Redshift e Apache Iceberg v3",
             "link": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
-            "descricao": "Amazon Redshift suporta Apache Iceberg v3, permitindo evoluir, rastrear e atualizar tabelas de data lake abertas in-place com SQL.",
+            "descricao": "O Amazon Redshift agora suporta Apache Iceberg v3, permitindo evoluir, rastrear e atualizar tabelas de data lake abertas in-place com SQL.",
             "data": "10/12/2026",
             "categoria": "Engenharia de Dados",
             "fonte": "AWS Big Data",
             "titulo_original": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3"
         },
         {
-            "titulo": "Como Commonwealth Bank of Australia construiu lineage de dados agente",
-            "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-            "descricao": "Commonwealth Bank of Australia e AWS Generative AI Innovation Center criaram CommDataIQ, app de lineage de dados agente em Amazon Bedrock AgentCore e Amazon Neptune Analytics.",
-            "data": "07/12/2026",
+            "titulo": "Dados não estruturados são sua próxima grande funcionalidade de IA. Entenda por que eles pertencem ao seu DAG.",
+            "link": "https://www.getdbt.com/blog/unstructured-data-ai-dag",
+            "descricao": "Transcrições, tickets e documentos contêm o contexto que agentes de IA precisam. Veja como modelar dados não estruturados no dbt.",
+            "data": "18/12/2026",
             "categoria": "IA Aplicada",
-            "fonte": "AWS Machine Learning",
-            "titulo_original": "How Commonwealth Bank of Australia built agentic data lineage"
-        },
-        {
-            "titulo": "Bosch e Databricks: Modelando a cadeia de valor de manufatura inteligente",
-            "link": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-            "descricao": "Fabricantes investiram em plataformas de dados, IA e governança para enfrentar desafios...",
-            "data": "11/12/2026",
-            "categoria": "Engenharia de Dados",
-            "fonte": "Databricks",
-            "titulo_original": "Bosch and Databricks: Shaping the intelligent manufacturing value chain"
+            "fonte": "dbt Labs",
+            "titulo_original": "Unstructured data is your killer AI feature. Here's why it belongs in your DAG."
         }
     ]
 }
