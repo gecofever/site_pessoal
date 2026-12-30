@@ -135,6 +135,38 @@ with col3:
 # ---------------------------------------------------------------------------
 section("IA APLICADA")
 
+# Time de agentes autônomos — destaque da seção (layout largo, como o CORA)
+with st.container(border=True):
+    col_agentes_img, col_agentes_text = st.columns([1.15, 1])
+
+    with col_agentes_img:
+        st.image(asset("projetos", "agentes.png"), width="stretch")
+
+    with col_agentes_text:
+        badge("EM PRODUÇÃO", kind="green")
+        st.markdown("### Time de agentes autônomos")
+        st.markdown(
+            "Sistema multiagente em operação: um hub delega, três especialistas executam e reportam"
+        )
+        st.markdown(
+            """
+            - Quatro agentes com perfil próprio — memória, skills, rotinas e credenciais isoladas
+            - Orquestração hub-and-fan-out: só o hub abre frente e distribui; especialista não decide escopo
+            - Estado fora da conversa: cada entrega mora num card de Kanban, com dono, prazo e bloqueio declarados
+            """
+        )
+        with st.expander("Ver arquitetura"):
+            st.markdown(
+                """
+                - Protocolo de fala fixo (dono / entrega / bloqueio / próximo passo), uma thread por tarefa
+                - Rotinas agendadas: fechamento diário, standup, varredura técnica e revisão semanal
+                - Gateway único multiplexado servindo os quatro perfis; aprovação humana por etapa (plano, escopo, execução)
+                - Stack: Hermes como runtime de agentes, Slack e Telegram como canais, Notion e Kanban em SQLite como estado, cron e systemd na operação
+                """
+            )
+        chips(["Hermes", "Python", "LLM", "Multiagente", "Slack", "Telegram", "Notion", "Kanban", "Cron"])
+
+
 col5, col6 = st.columns(2)
 
 with col5:

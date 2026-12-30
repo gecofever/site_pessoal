@@ -77,7 +77,7 @@ with col_contact:
 metric_row([
     ("3+", "anos em dados"),
     ("70%", "menos tempo de análise de estoque"),
-    ("6", "projetos no portfólio"),
+    ("7", "projetos no portfólio"),
 ])
 
 
